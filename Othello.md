@@ -1,2 +1,2 @@
-Welcome to the Othello wiki!
+Welcome to the Othello wiki!  
 Also called Reversi!
